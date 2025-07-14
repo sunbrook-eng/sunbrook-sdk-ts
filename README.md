@@ -1,0 +1,14 @@
+# @sunbrook/sdk
+
+Official TypeScript SDK for Sunbrook public storefront catalog and partner APIs.
+
+## Quick Start
+
+```ts
+import { SunbrookClient } from "@sunbrook/sdk";
+
+const client = new SunbrookClient({ apiKey: process.env.SUNBROOK_API_KEY! });
+const items = await client.listCatalogItems({ limit: 25 });
+```
+
+See `SUPPORT.md` for Node.js runtime support windows and `RELEASE.md` for publishing cadence.
