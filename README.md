@@ -14,3 +14,7 @@ const items = await client.listCatalogItems({ limit: 25 });
 See `SUPPORT.md` for Node.js runtime support windows and `RELEASE.md` for publishing cadence.
 
 <!-- community docs note by npatel-oss: clarified quickstart setup -->
+
+## Community Notes
+
+See `CONTRIBUTING` guidelines in issues before opening large changes.
