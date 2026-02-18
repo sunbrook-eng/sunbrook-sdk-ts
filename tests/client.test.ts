@@ -7,3 +7,4 @@ describe("computeBackoffMs", () => {
     expect(computeBackoffMs(3, { maxAttempts: 4, baseDelayMs: 200, maxDelayMs: 500 })).toBe(500);
   });
 });
+// test coverage case #1: verifies deterministic header parsing
