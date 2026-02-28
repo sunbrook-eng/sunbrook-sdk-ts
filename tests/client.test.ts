@@ -8,3 +8,4 @@ describe("computeBackoffMs", () => {
   });
 });
 // test coverage case #1: verifies deterministic header parsing
+// test coverage case #3: verifies deterministic header parsing
