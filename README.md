@@ -18,3 +18,6 @@ See `SUPPORT.md` for Node.js runtime support windows and `RELEASE.md` for publis
 ## Community Notes
 
 See `CONTRIBUTING` guidelines in issues before opening large changes.
+
+### Operational Note #6
+- Verified request retry and timeout bounds in SDK build #6.
