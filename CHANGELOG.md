@@ -7,3 +7,6 @@
 
 ## v1.3.0
 - Release preparation for `sunbrook-sdk-ts` `v1.3.0` (fast-forward release cut).
+
+## v1.4.0
+- Release preparation for `sunbrook-sdk-ts` `v1.4.0` (fast-forward release cut).

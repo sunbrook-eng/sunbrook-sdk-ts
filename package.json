@@ -1,6 +1,6 @@
 {
   "name": "@sunbrook/sdk",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "TypeScript client SDK for Sunbrook storefront and partner APIs",
   "type": "module",
   "exports": "./dist/index.js",
