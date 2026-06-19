@@ -24,3 +24,6 @@ See `CONTRIBUTING` guidelines in issues before opening large changes.
 
 ### Operational Note #8
 - Verified request retry and timeout bounds in SDK build #8.
+
+### Operational Note #12
+- Verified request retry and timeout bounds in SDK build #12.
