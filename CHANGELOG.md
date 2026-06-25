@@ -10,3 +10,4 @@
 
 ## v1.4.0
 - Release preparation for `sunbrook-sdk-ts` `v1.4.0` (fast-forward release cut).
+- Follow-up hardening for change #14 after review feedback.
