@@ -1,0 +1,11 @@
+# markdownlint-cli2 settings for the repository Markdown (README, CONTRIBUTING, SUPPORT, RELEASE).
+config:
+  default: true
+  MD013: false
+  MD024:
+    siblings_only: true
+  MD033: false
+ignores:
+  - "node_modules/**"
+  - "dist/**"
+  - "CHANGELOG.md"
