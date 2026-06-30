@@ -11,6 +11,27 @@ const client = new SunbrookClient({ apiKey: process.env.SUNBROOK_API_KEY! });
 const items = await client.listCatalogItems({ limit: 25 });
 ```
 
+## Retries and Timeouts
+
+Every request has a timeout and a retry policy. The defaults are:
+
+| Option | Default | Meaning |
+| --- | --- | --- |
+| `timeoutMs` | `8000` | Abort a single attempt after this many milliseconds. |
+| `retry.maxAttempts` | `3` | Total attempts, including the first one. |
+| `retry.baseDelayMs` | `200` | Delay before the second attempt; doubles each retry. |
+| `retry.maxDelayMs` | `4000` | Upper bound for any single backoff delay. |
+
+```ts
+const client = new SunbrookClient({
+  apiKey: process.env.SUNBROOK_API_KEY!,
+  timeoutMs: 5000,
+  retry: { maxAttempts: 5, baseDelayMs: 250, maxDelayMs: 2000 },
+});
+```
+
+Use `computeBackoffMs(attempt, policy)` to preview the delay schedule.
+
 See `SUPPORT.md` for Node.js runtime support windows and `RELEASE.md` for publishing cadence.
 
 <!-- community docs note by npatel-oss: clarified quickstart setup -->
